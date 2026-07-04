@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-sand-50: #faf6f0;
+  --color-sand-100: #f0e6d6;
+  --color-sand-200: #e2d4bc;
+  --color-oasis-50: #eef7f0;
+  --color-oasis-100: #d4ecd9;
+  --color-oasis-500: #4a7c59;
+  --color-oasis-600: #3d6649;
+  --color-oasis-700: #2f5038;
+  --color-water-400: #5ba4c9;
+  --color-water-500: #3d8ab0;
+  --color-sun-400: #e8b84a;
+  --color-sun-500: #d4a017;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply bg-sand-50 text-stone-800 antialiased;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+#root {
+  @apply min-h-dvh;
+}
